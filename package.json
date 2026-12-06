@@ -41,7 +41,7 @@
   },
   "homepage": "",
   "devDependencies": {
-    "@ldo/cli": "^0.0.1-alpha.24",
+    "@ldo/cli": "^1.0.0-alpha.53",
     "@rollup/plugin-commonjs": "^29.0.0",
     "@rollup/plugin-node-resolve": "^16.0.1",
     "@rollup/plugin-typescript": "^12.1.4",
